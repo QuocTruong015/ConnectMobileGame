@@ -1,0 +1,1 @@
+C:\Users\QUOC\Downloads\Connect-main\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\4k3b1a4t\obj\armeabi-v7a

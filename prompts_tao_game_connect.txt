@@ -1,0 +1,21 @@
+1. Tạo màn chơi runtime từ dữ liệu LevelData
+Hãy viết GameplayManager để đọc LevelData hiện tại, tạo board dạng lưới, spawn các node ở từng ô, tô màu các node là điểm đầu/cuối của mỗi đường, và thiết lập liên kết giữa các node kề nhau theo bốn hướng.
+
+2. Xử lý thao tác kéo nối node
+Hãy viết logic cho người chơi kéo chuột để nối các node liền kề. Khi kéo từ một node màu sang node kế bên, tạo cạnh nối, truyền màu cho node mới, cho phép xóa/ghi đè đường cũ nếu người chơi kéo lại, và ngăn nối sai màu vào điểm kết thúc của màu khác.
+
+3. Kiểm tra điều kiện thắng
+Hãy thêm điều kiện thắng cho game Connect: tất cả ô trên board phải thuộc một đường hợp lệ, mỗi cặp điểm cùng màu phải được nối với nhau, không có node rỗng hoặc đường sai. Khi thắng thì mở khóa level tiếp theo và hiện UI chiến thắng.
+
+4. Tạo tool tự sinh màn chơi
+Hãy tạo một LevelGenerator trong Unity Editor để tự sinh màn chơi. Tool cần tạo board preview, tạo node preview trên lưới, sinh LevelData asset mới trong thư mục Assets/Common/Prefabs/Levels, và lưu danh sách đường nối vào LevelData.
+
+5. Viết thuật toán sinh màn bằng backtracking
+Hãy viết thuật toán tự sinh màn Connect bằng backtracking. Thuật toán cần lấp đầy toàn bộ grid bằng nhiều đường màu, mỗi đường có ít nhất 3 ô, tránh tạo vùng trống bị cô lập, kiểm tra các vùng trống nhỏ còn giải được hay không, và trả về danh sách Edge làm lời giải của màn.
+Có thể thêm 2 prompt phụ nếu thầy yêu cầu chi tiết hơn:
+
+6. Tạo giao diện chọn stage và level
+Hãy tạo MainMenu cho game gồm các nút chọn stage và level. LevelButton cần kiểm tra level đã mở khóa chưa, hiển thị trạng thái khóa/mở, và khi bấm vào level thì cập nhật GameManager rồi chuyển sang scene Gameplay.
+
+7. Tạo renderer cho node và cạnh nối
+Hãy tạo NodeRenderer/Node để hiển thị điểm màu, cạnh nối theo bốn hướng, trạng thái node rỗng, no
